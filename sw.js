@@ -18,5 +18,5 @@ self.addEventListener('fetch',event=>{
   url.hash='';
   url.searchParams.set('launch',String(Date.now()));
   event.respondWith(fetch(url,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'}).catch(()=>new Response(
-    '<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TravelLine Music Band</title><body style="background:#121215;color:#f5f4ed;padding:9vw;font:17px system-ui"><strong style="color:#ff774e">TravelLine Music Band</strong><h1>Репертуар недоступен</h1><p>Проверьте интернет и повторите попытку.</p><a style="color:#ff885b" href="./">Обновить</a></body></html>',{headers:{'Content-Type':'text/html;charset=utf-8','Cache-Control':'no-store'}})));
+    '<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TravelLine Music Band</title><body style="background:#121215;color:#f9f8ff;padding:9vw;font:17px system-ui"><strong style="color:#d1b3ff">TravelLine Music Band</strong><h1>Репертуар недоступен</h1><p>Проверьте интернет и повторите попытку.</p><a style="color:#d1b3ff" href="./">Обновить</a></body></html>',{headers:{'Content-Type':'text/html;charset=utf-8','Cache-Control':'no-store'}})));
 });
