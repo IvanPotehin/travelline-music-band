@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="grooves" x2=".95" y2=".23">
+      <stop stop-color="#17403d"/><stop offset=".5" stop-color="#061d24"/><stop offset="1" stop-color="#324b45"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".39" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <path fill="#e1cf55" d="M0 0h240v240H0z"/>
+  <path fill="#649259" d="M0 15 240 143v18L0 33zm0 28 240 128v69H0z"/>
+  <g transform="translate(68 111)">
+    <circle r="126" fill="url(#grooves)" stroke="#071d20" stroke-width="7"/>
+    <path fill="#5b7a6f" opacity=".58" d="M0 0-77-100Q-54-119-26-123zM0 0 77 100Q54 119 26 123z"/>
+    <g fill="none" stroke="#88a69a" stroke-width="2" opacity=".55">
+      <circle r="116"/><circle r="109"/><circle r="100"/><circle r="93"/><circle r="85"/>
+      <circle r="74"/><circle r="68"/><circle r="61"/>
+    </g>
+    <circle r="50" fill="#ffd891"/>
+    <path fill="#ee5e2a" d="M-50 0a50 50 0 1 1 100 0zm6 23h88a50 50 0 0 1-88 0z"/>
+    <circle r="13" fill="#f6e5ae"/><circle r="7" fill="#061e24"/>
+  </g>
+  <circle cx="201" cy="38" r="30" fill="#19313a"/>
+  <circle cx="201" cy="38" r="19" fill="#afad85"/>
+  <path d="M201 38 187 159 149 198" fill="none" stroke="#19313a" stroke-width="21" stroke-linecap="round"/>
+  <path d="M201 38 187 159 149 198" fill="none" stroke="#ffe8b5" stroke-width="11" stroke-linecap="round"/>
+  <path fill="#e95127" stroke="#15272b" stroke-width="4" d="m166 158 24 22-38 39-24-23z"/>
+  <path filter="url(#grain)" opacity=".28" d="M0 0h240v240H0z"/>
+</svg>

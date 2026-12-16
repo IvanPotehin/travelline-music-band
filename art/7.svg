@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#072b3c"/><stop offset="1" stop-color="#147789"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".39" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <path fill="url(#night)" d="M0 0h240v240H0z"/>
+  <circle cx="91" cy="99" r="62" fill="#ffd881"/>
+  <path fill="#166b75" d="M0 110h85l-22 5H0zm112-29h128v5h-93zm-112 52h240v107H0z"/>
+  <path fill="#ffb553" d="M39 133h104l-11 5H51zm21 9h75l-25 6H49zm-11 11h80l-8 5H52zm14 11h49l5 5H74zm-12 10h79l-34 5H64zm22 9h41l-7 6H82zm-9 15h55l-31 6H72zm13 14h25l-8 6H84z"/>
+  <path fill="#092d41" d="M0 141h63l-8 4H0zm121 7h119v5h-98zM0 161h61l-23 6H0zm0 24h81l7 5H0zm111 5h129v11H141zm-111 14h65l13 6H0zm0 16h141l-25 5H36L0 234zm78 20 24-7 138-18v25z"/>
+  <path fill="#091e30" d="M118 160h101l-20 18h-63zM178 49h4v112h-4z"/>
+  <path fill="#fce8b3" d="M172 61q-12 35-11 92h-51q35-40 62-92"/>
+  <path fill="#f37848" d="M188 77q26 35 29 76h-29z"/>
+  <path fill="#fce8b3" d="M180 48v15l-29-7zM34 16l2 10 10 2-10 2-2 10-2-10-10-2 10-2zm165 5 2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+  <circle fill="#fce8b3" cx="139" cy="24" r="3"/>
+  <path filter="url(#grain)" opacity=".29" d="M0 0h240v240H0z"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="space" x2=".35" y2="1">
+      <stop stop-color="#20153c"/><stop offset="1" stop-color="#875790"/>
+    </linearGradient>
+    <clipPath id="planet"><circle r="71"/></clipPath>
+    <path id="star" d="M0-18Q1-2 13 0 1 1 0 18-1 1-13 0-1-2 0-18"/>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".39" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <path fill="url(#space)" d="M0 0h240v240H0z"/>
+  <g fill="#fff1d8">
+    <use href="#star" x="35" y="51"/><use href="#star" x="187" y="199"/>
+    <use href="#star" transform="translate(209 159) scale(.55)"/>
+    <circle cx="23" cy="115" r="3"/><circle cx="92" cy="198" r="2"/><circle cx="215" cy="27" r="3"/><circle cx="128" cy="22" r="2"/>
+  </g>
+  <circle cx="53" cy="201" r="15" fill="#f9968e"/>
+  <circle cx="157" cy="31" r="8" fill="#b093ea"/>
+  <g transform="translate(120 119) rotate(-28)">
+    <g fill="none">
+      <ellipse rx="120" ry="25" stroke="#d4abff" stroke-width="12"/>
+      <ellipse rx="133" ry="35" stroke="#fbb0bb" stroke-width="4"/>
+    </g>
+    <g clip-path="url(#planet)">
+      <circle r="71" fill="#d3a9ff"/>
+      <path fill="#f9c9de" d="M-80-43h160v10H-80zm0 21H80v10H-80zm0-60H80v33H-80z"/>
+      <path fill="#9b67d0" d="M-80-9H80V9H-80zm0 24H80v70H-80z"/>
+      <path fill="#6c3e97" d="M-80 34H80v6H-80zm0 14H80v29H-80z"/>
+      <path fill="#341452" opacity=".58" d="M20-76A70 70 0 0 1-31 50L-62 73 38 92 90 37 83-69Z"/>
+    </g>
+    <path fill="none" stroke="#ffdfbd" stroke-width="12" d="M-120 0A120 25 0 0 0 120 0"/>
+    <path fill="none" stroke="#feb1cc" stroke-width="4" d="M-133 0A133 35 0 0 0 133 0"/>
+  </g>
+  <path filter="url(#grain)" opacity=".3" d="M0 0h240v240H0z"/>
+</svg>

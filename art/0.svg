@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f0a045"/><stop offset="1" stop-color="#f57332"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".39" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <path id="pine" d="M0 0-5 18-2 17-11 38-5 36-16 58-3 54-3 67H3V54L16 58 5 36 11 38 2 17 5 18Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h240v240H0z"/>
+  <circle fill="#fff1b1" cx="148" cy="85" r="63"/>
+  <path fill="#fcb451" d="M0 115h148l8 3H0zm145-31h95v5h-68zm46-15h49v3h-33z"/>
+  <path fill="#cb4b22" d="M0 101 26 93 74 132 112 108 124 115 147 99 191 131 240 108V240H0z"/>
+  <path fill="#73312a" d="M0 109 43 84 54 88 71 71 106 112 122 119 140 140 171 162 0 207z"/>
+  <path fill="#ffb452" d="M21 98 43 84 54 88 71 71 106 112 122 119 140 140 97 113 73 90 81 110 61 95 39 106 47 93z"/>
+  <path fill="#313538" d="M0 121 34 130 58 125 123 172 160 147 173 147 219 106 240 124V240H0z"/>
+  <path fill="#ef783a" d="M126 173 160 147 173 147 219 106 196 142 201 143 174 158 183 146 166 155 160 153z"/>
+  <path fill="#161f26" d="M0 171 69 192 119 210 187 179 240 163V240H0z"/>
+  <g fill="#161f26">
+    <use href="#pine" transform="translate(7 105) scale(1.3)"/>
+    <use href="#pine" x="34" y="132"/>
+    <use href="#pine" transform="translate(57 154) scale(.8)"/>
+    <use href="#pine" transform="translate(78 176) scale(.5)"/>
+    <use href="#pine" transform="translate(190 152) scale(.65)"/>
+    <use href="#pine" x="210" y="122"/>
+    <use href="#pine" transform="translate(236 77) scale(1.65)"/>
+  </g>
+  <path fill="#3c3028" d="M29 39q11-1 16 6 5-12 22-13-15 6-21 20-6-9-17-13zm37 11q6-1 10 2 2-6 12-6-8 3-11 11z"/>
+  <path filter="url(#grain)" opacity=".29" d="M0 0h240v240H0z"/>
+</svg>

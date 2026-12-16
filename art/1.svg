@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="surf" x2="0" y2="1">
+      <stop stop-color="#6fcdea"/><stop offset=".55" stop-color="#1488bc"/><stop offset="1" stop-color="#104089"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".39" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <path fill="#85d4ed" d="M0 0h240v240H0z"/>
+  <circle cx="185" cy="74" r="44" fill="#fff2c6"/>
+  <path fill="#e1faf0" d="M176 68h64v5h-43zm-79 54h143v4H114zm-5 13h78l-12 3H92z"/>
+  <path fill="#133669" d="M0 160C80 124 108 184 240 138V240H0z"/>
+  <path fill="#0c2450" d="M0 114Q37 30 92 44C145 46 167 91 142 114 142 89 113 84 103 104 83 152 165 195 240 149V240H0z"/>
+  <path fill="url(#surf)" d="M0 80C45 12 116 25 139 71 68 45 63 178 181 186Q209 188 240 176V240H0z"/>
+  <g fill="none" stroke="#092856">
+    <path stroke-width="10" d="M-15 162Q3 45 95 50C-3 61 22 230 185 255M69 56C19 95 57 225 210 231"/>
+    <path stroke-width="5" d="M74 56C27 122 97 223 239 202M-12 171Q14 240 106 266M17 112Q-5 204 118 250"/>
+  </g>
+  <path fill="#e9fff7" d="M0 62Q13 30 33 37 37 13 62 24 74 8 95 23 115 16 124 37 146 33 150 56 177 66 160 94 166 115 140 122 151 94 129 97 133 81 113 82 120 64 95 68 99 49 73 54L81 42Q28 46 0 117z"/>
+  <path fill="#36a9d2" d="M82 34Q146 29 149 91 132 47 82 34M240 163Q198 185 168 175 190 172 207 161 219 161 240 148z"/>
+  <path fill="#e9fff7" d="M0 201Q16 176 29 200 47 188 56 213 77 207 88 240H0zM168 199Q187 191 198 201 210 181 220 189 231 175 240 176V240H211Q235 218 168 199z"/>
+  <g fill="#e9fff7">
+    <circle cx="170" cy="111" r="8"/><circle cx="152" cy="136" r="4"/>
+    <circle cx="184" cy="94" r="4"/><circle cx="150" cy="29" r="6"/>
+    <circle cx="36" cy="179" r="5"/><circle cx="118" cy="111" r="5"/>
+  </g>
+  <path filter="url(#grain)" opacity=".28" d="M0 0h240v240H0z"/>
+</svg>
